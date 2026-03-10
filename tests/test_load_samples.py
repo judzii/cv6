@@ -10,8 +10,8 @@ def test_load_samples_case1(tmp_path):
 
 
 def test_load_samples_case2(tmp_path):
-    csv = "S1,1,2,3\nS2,4,5,6\n"
+    csv = "S1,1,2\nS2,4,5\nS3,2,4\n"
     file_path = tmp_path / "samples.csv"
     file_path.write_text(csv)
-    expected = {"S1": [1, 2, 3], "S2": [4, 5, 6]}
+    expected = {"S1": [1, 2], "S2": [4, 5], "S3": [2, 4]}
     assert load_samples(file_path) == expected
