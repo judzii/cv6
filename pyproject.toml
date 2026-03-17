@@ -5,6 +5,7 @@ description = "Cells analysis"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "matplotlib>=3.10.8",
     "pytest>=9.0.2",
 ]
 
